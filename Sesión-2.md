@@ -35,3 +35,6 @@ tambien permite cifrar los datos y comprimirlos. se puede decir que esta capa fu
 
 **Proxy server:** en una empresa que usa internet, un proxy server es un servidor que funciona como intermediario entre el ordenador de un usuario e internet.
 
+
+**protocolos no orientados a conexion:** IP, UDP
+**orientados a la conexion:** TCP
