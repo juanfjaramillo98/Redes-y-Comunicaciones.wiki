@@ -9,9 +9,13 @@
 **Metodos de Instancia**
 
 -Socket accept()
+
 -void close()
+
 -InetAdress getInetAdress()
+
 -int getLocalPort()
+
 -String toString()
 
 
@@ -20,17 +24,25 @@
 Para establecer la comunicacion cliente/ servidor con java, se requieren dos partes:
 
 **un componente servidor que debe:**
+
 a) Establecer un ServerSocket asociado al puerto por el cual va a atender.
+
 b) utilizar el metodo accept() para escuchar la solicitudes del cliente y crear un socket asociado a la solicitud.
+
 c) Crear los flujos de entrada y salida que actuaran como canal de comunicaciones del lado del servidor.
+
 d) realizar el proceso solicitado por el cliente.
+
 e) enviar los resultados al cliente.
 
 **un componente cliente debe:**
 
 a) crear un socket asociado al servidor y al puerto donde se encuentra el servicio requerido
+
 b) crear los flujos de entrada y salida que actuaran como canal de comunicacion del lado del cliente
+
 c) enviar al servidor los datos que necesite para procesar su solicitud( si necesita)
+
 d) recibir respuesta del servidor.
 
 
