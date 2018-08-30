@@ -1,0 +1,3 @@
+**Lineas electricas:** estas lineas transportan energía electrica a las casas, y el cableado electrico dentro de las casas distribuye la energia a los tomas de corriente. Las propiedades eléctricas del cableado varían de una casa a la otra y cambian a medida que los electrodomésticos se encienden y apagan, lo cual hace que las señales de datos reboten alrededor del cableado. Las corrientes transitorias que se producen al encender y apagar los electrodomésticos crean ruido eléctrico a través de un amplio rango de frecuencias.
+
+**Fibra óptica:** 
